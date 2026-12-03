@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330">
+  <defs>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#264253" stroke-width=".58"/></pattern>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="5.6" refY="3" orient="auto" markerUnits="strokeWidth"><path d="m1 1 4 2-4 2" fill="none" stroke="#9ce8f4" stroke-width="1"/></marker>
+    <marker id="quiet" markerWidth="7" markerHeight="7" refX="5.6" refY="3" orient="auto" markerUnits="strokeWidth"><path d="m1 1 4 2-4 2" fill="none" stroke="#b3c2ce" stroke-width="1"/></marker>
+  </defs>
+  <rect width="720" height="330" fill="#0a141e"/>
+  <rect width="720" height="330" fill="url(#grid)" opacity=".68"/>
+  <path d="M181 36v257M365 36v257" stroke="#557788" stroke-dasharray="3 4" opacity=".8"/>
+  <g fill="#eaf4f6" font-family="system-ui,sans-serif" font-size="15" font-weight="650" letter-spacing="2">
+    <text x="42" y="61"><tspan fill="#9ce8f4">01</tspan><tspan dx="9">TRIGGER</tspan></text>
+    <text x="214" y="61"><tspan fill="#9ce8f4">02</tspan><tspan dx="9">VALIDATE</tspan></text>
+    <text x="428" y="61"><tspan fill="#9ce8f4">03</tspan><tspan dx="9">ROUTE</tspan></text>
+  </g>
+  <g fill="#0d1a26" stroke="#d7e8ee" stroke-width="1.7">
+    <rect x="50" y="142" width="70" height="62" rx="13"/>
+    <rect x="219" y="142" width="70" height="62" rx="13"/>
+    <rect x="391" y="152" width="42" height="42" rx="5" transform="rotate(45 412 173)" stroke="#b9e8ef"/>
+    <rect x="568" y="105" width="54" height="49" rx="11" stroke="#b9e8ef"/>
+    <rect x="568" y="195" width="54" height="49" rx="11"/>
+  </g>
+  <g stroke="#9ce8f4" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M121 173h91" marker-end="url(#arrow)"/><path d="M290 173h87" marker-end="url(#arrow)"/>
+    <path d="M423 153v-6c0-11 10-17 26-17h115" marker-end="url(#arrow)"/>
+    <path d="M423 193v6c0 12 10 20 26 20h115" stroke="#b3c2ce" marker-end="url(#quiet)"/>
+    <path d="m404 174 5 5 10-11"/>
+    <rect x="584" y="121" width="22" height="15" rx="2"/><path d="M584 126h22m-15 0v10m8-10v10"/>
+  </g>
+  <g stroke="#edf5f7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="85" cy="161" r="4.8"/><circle cx="75" cy="181" r="4.8"/><circle cx="95" cy="181" r="4.8"/><path d="m82 165-4 10m10-10 4 10m-13 6h11"/>
+    <ellipse cx="254" cy="161" rx="14" ry="5"/><path d="M240 161v20c0 3 6 6 14 6s14-3 14-6v-20m-28 10c0 3 6 6 14 6s14-3 14-6"/>
+    <path d="m587 213 6 6-6 6m8-12 6 6-6 6"/>
+  </g>
+  <g font-family="system-ui,sans-serif" font-size="14" fill="#e6eff1">
+    <text x="85" y="228" text-anchor="middle">Webhook</text>
+    <text x="85" y="248" text-anchor="middle" fill="#b3c2ce">New data</text>
+    <text x="254" y="228" text-anchor="middle">Check</text>
+    <text x="254" y="248" text-anchor="middle">duplicates</text>
+    <text x="632" y="134">Save result</text>
+    <text x="632" y="224">Skip</text>
+  </g>
+  <rect x="461" y="118" width="74" height="24" rx="6" fill="#9ce8f4"/>
+  <rect x="461" y="207" width="74" height="24" rx="6" fill="#b3c2ce"/>
+  <g font-family="system-ui,sans-serif" font-size="12" font-weight="650" fill="#132430" text-anchor="middle">
+    <text x="498" y="134">Valid</text><text x="498" y="223">Duplicate</text>
+  </g>
+</svg>
